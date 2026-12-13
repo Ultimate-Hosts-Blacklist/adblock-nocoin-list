@@ -1,32 +1,34 @@
 {
     "counter": {
         "Cloudflare, Inc.": 4,
+        "DOMAINER-RU": 2,
         "GoDaddy.com, LLC": 2,
         "Gransy s.r.o.": 2,
         "Key-Systems LLC": 2,
         "Name.com, Inc": 2,
-        "NameCheap, Inc.": 6,
+        "NameCheap, Inc.": 8,
         "NameSilo, LLC": 2,
         "OVH": 2,
         "REG-GRANSY": 2,
         "Realtime Register B.V.": 2,
         "Spaceship, Inc.": 2,
         "humbly, LLC": 2,
-        "total": 30
+        "total": 34
     },
     "percentage": {
-        "Cloudflare, Inc.": 13.333333333333334,
-        "GoDaddy.com, LLC": 6.666666666666667,
-        "Gransy s.r.o.": 6.666666666666667,
-        "Key-Systems LLC": 6.666666666666667,
-        "Name.com, Inc": 6.666666666666667,
-        "NameCheap, Inc.": 20.0,
-        "NameSilo, LLC": 6.666666666666667,
-        "OVH": 6.666666666666667,
-        "REG-GRANSY": 6.666666666666667,
-        "Realtime Register B.V.": 6.666666666666667,
-        "Spaceship, Inc.": 6.666666666666667,
-        "humbly, LLC": 6.666666666666667,
-        "total": 100.00000000000003
+        "Cloudflare, Inc.": 11.764705882352942,
+        "DOMAINER-RU": 5.882352941176471,
+        "GoDaddy.com, LLC": 5.882352941176471,
+        "Gransy s.r.o.": 5.882352941176471,
+        "Key-Systems LLC": 5.882352941176471,
+        "Name.com, Inc": 5.882352941176471,
+        "NameCheap, Inc.": 23.529411764705884,
+        "NameSilo, LLC": 5.882352941176471,
+        "OVH": 5.882352941176471,
+        "REG-GRANSY": 5.882352941176471,
+        "Realtime Register B.V.": 5.882352941176471,
+        "Spaceship, Inc.": 5.882352941176471,
+        "humbly, LLC": 5.882352941176471,
+        "total": 99.99999999999997
     }
 }
