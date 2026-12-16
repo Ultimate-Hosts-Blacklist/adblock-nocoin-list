@@ -2,19 +2,19 @@
     "currently_under_test": false,
     "days_until_next_test": 2,
     "description": "Block lists to prevent JavaScript miners",
-    "end_datetime": "2026-12-15T04:13:28.555309",
-    "end_epoch": 1797308008.555309,
+    "end_datetime": "2026-12-16T03:16:07.004960",
+    "end_epoch": 1797390967.00496,
     "issue_link": "https://github.com/hoshsadiq/adblock-nocoin-list/issues/new/choose",
     "link": "https://github.com/hoshsadiq/adblock-nocoin-list/",
     "name": "adblock-nocoin-list",
-    "previous_end_datetime": "2026-12-13T18:52:01.403642",
-    "previous_end_epoch": 1797187921.403642,
-    "previous_start_datetime": "2026-12-13T18:34:06.339125",
-    "previous_start_epoch": 1797186846.339125,
+    "previous_end_datetime": "2026-12-15T04:13:28.555309",
+    "previous_end_epoch": 1797308008.555309,
+    "previous_start_datetime": "2026-12-15T03:58:56.838859",
+    "previous_start_epoch": 1797307136.838859,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
-    "start_datetime": "2026-12-15T03:58:56.838859",
-    "start_epoch": 1797307136.838859
+    "start_datetime": "2026-12-16T03:05:20.744740",
+    "start_epoch": 1797390320.74474
 }
